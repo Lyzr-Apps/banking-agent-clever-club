@@ -1,0 +1,68 @@
+{
+  "agent_name": "Fraud & Security Agent",
+  "agent_id": "6982f0ff30288e06db643e6b",
+  "agent_purpose": "analyzer",
+  "description": "Returns fraud alerts, security verification status, and risk assessments",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "alert_id": "string",
+      "alert_type": "string",
+      "risk_level": "string",
+      "verification_status": "string",
+      "action_taken": "string",
+      "case_id": "string",
+      "recommendations": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "alert_id": "",
+      "alert_type": "",
+      "risk_level": "",
+      "verification_status": "failed",
+      "action_taken": "No valid transaction or activity data provided for analysis.",
+      "case_id": "",
+      "recommendations": [
+        "Please provide specific transaction, access, or identity data for analysis.",
+        "Ensure all relevant fields are included for accurate fraud and security assessment."
+      ],
+      "summary": "Sample data for testing is insufficient; actual activity details are required to perform fraud detection and analysis."
+    },
+    "metadata": {
+      "agent_name": "Fraud & Security Agent",
+      "timestamp": "2024-06-16T14:22:38Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:11:05.929185",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "alert_id": "",
+      "alert_type": "",
+      "risk_level": "",
+      "verification_status": "failed",
+      "action_taken": "No valid transaction or activity data provided for analysis.",
+      "case_id": "",
+      "recommendations": [
+        "Please provide specific transaction, access, or identity data for analysis.",
+        "Ensure all relevant fields are included for accurate fraud and security assessment."
+      ],
+      "summary": "Sample data for testing is insufficient; actual activity details are required to perform fraud detection and analysis."
+    },
+    "metadata": {
+      "agent_name": "Fraud & Security Agent",
+      "timestamp": "2024-06-16T14:22:38Z"
+    }
+  }
+}

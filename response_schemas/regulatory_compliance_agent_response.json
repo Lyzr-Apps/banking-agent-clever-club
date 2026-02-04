@@ -1,0 +1,56 @@
+{
+  "agent_name": "Regulatory & Compliance Agent",
+  "agent_id": "6982f16f1d2d8a7bf2fe5b91",
+  "agent_purpose": "analyzer",
+  "description": "Returns tax statements, TDS certificates, and compliance status information",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "document_type": "string",
+      "financial_year": "string",
+      "total_tax_deducted": "number",
+      "documents_generated": [
+        "any"
+      ],
+      "compliance_status": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "document_type": "",
+      "financial_year": "",
+      "total_tax_deducted": 0,
+      "documents_generated": [],
+      "compliance_status": "pending",
+      "summary": "No valid tax or compliance data provided. Please submit specific tax, TDS, or compliance details to proceed with the analysis."
+    },
+    "metadata": {
+      "agent_name": "Regulatory & Compliance Agent",
+      "timestamp": "2024-06-20T11:06:42Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:12:56.493057",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "document_type": "",
+      "financial_year": "",
+      "total_tax_deducted": 0,
+      "documents_generated": [],
+      "compliance_status": "pending",
+      "summary": "No valid tax or compliance data provided. Please submit specific tax, TDS, or compliance details to proceed with the analysis."
+    },
+    "metadata": {
+      "agent_name": "Regulatory & Compliance Agent",
+      "timestamp": "2024-06-20T11:06:42Z"
+    }
+  }
+}

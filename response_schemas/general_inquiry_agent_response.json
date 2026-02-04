@@ -1,0 +1,55 @@
+{
+  "agent_name": "General Inquiry Agent",
+  "agent_id": "6982f15b1d2d8a7bf2fe5b8e",
+  "agent_purpose": "assistant",
+  "description": "Returns general banking information, FAQs, locations, and product details",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "inquiry_type": "string",
+      "answer": "string",
+      "locations": [
+        "any"
+      ],
+      "related_products": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "inquiry_type": "faq",
+      "answer": "Hello! How can I assist you today? I can help answer questions about banking products, provide branch and ATM locations, and offer general information about our banking services.",
+      "locations": [],
+      "related_products": [],
+      "summary": "Sample response providing a general greeting and overview of available banking assistance."
+    },
+    "metadata": {
+      "agent_name": "General Inquiry Agent",
+      "timestamp": "2024-06-13T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:12:36.181728",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "inquiry_type": "faq",
+      "answer": "Hello! How can I assist you today? I can help answer questions about banking products, provide branch and ATM locations, and offer general information about our banking services.",
+      "locations": [],
+      "related_products": [],
+      "summary": "Sample response providing a general greeting and overview of available banking assistance."
+    },
+    "metadata": {
+      "agent_name": "General Inquiry Agent",
+      "timestamp": "2024-06-13T10:00:00Z"
+    }
+  }
+}

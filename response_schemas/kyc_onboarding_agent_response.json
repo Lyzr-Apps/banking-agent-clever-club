@@ -1,0 +1,64 @@
+{
+  "agent_name": "KYC & Onboarding Agent",
+  "agent_id": "6982f1404617dfd7d5c87e34",
+  "agent_purpose": "analyzer",
+  "description": "Returns KYC verification status, document requirements, and onboarding progress",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "kyc_status": "string",
+      "documents_required": [
+        "any"
+      ],
+      "documents_submitted": [
+        "any"
+      ],
+      "verification_progress": "number",
+      "next_steps": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "kyc_status": "incomplete",
+      "documents_required": [],
+      "documents_submitted": [],
+      "verification_progress": 0,
+      "next_steps": [
+        "Please provide specific KYC or onboarding data or a customer identifier to proceed with the analysis."
+      ],
+      "summary": "No customer data or document information was provided. Unable to analyze KYC status or verification details."
+    },
+    "metadata": {
+      "agent_name": "KYC & Onboarding Agent",
+      "timestamp": "2024-06-16T00:52:51Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:12:11.167771",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "kyc_status": "incomplete",
+      "documents_required": [],
+      "documents_submitted": [],
+      "verification_progress": 0,
+      "next_steps": [
+        "Please provide specific KYC or onboarding data or a customer identifier to proceed with the analysis."
+      ],
+      "summary": "No customer data or document information was provided. Unable to analyze KYC status or verification details."
+    },
+    "metadata": {
+      "agent_name": "KYC & Onboarding Agent",
+      "timestamp": "2024-06-16T00:52:51Z"
+    }
+  }
+}

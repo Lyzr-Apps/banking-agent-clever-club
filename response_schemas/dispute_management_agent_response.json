@@ -1,0 +1,57 @@
+{
+  "agent_name": "Dispute Management Agent",
+  "agent_id": "6982f0bc1ae7615e896e01ad",
+  "agent_purpose": "analyzer",
+  "description": "Returns dispute ticket information, status, and resolution timeline",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "ticket_id": "string",
+      "dispute_type": "string",
+      "amount_disputed": "string",
+      "dispute_status": "string",
+      "estimated_resolution_days": "string",
+      "timeline": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "ticket_id": "",
+      "dispute_type": "",
+      "amount_disputed": "",
+      "dispute_status": "",
+      "estimated_resolution_days": "",
+      "timeline": "",
+      "summary": "No specific dispute information provided. Please supply details such as the type of dispute, amount, or transaction in question for analysis."
+    },
+    "metadata": {
+      "agent_name": "Dispute Management Agent",
+      "timestamp": "2024-06-14T00:15:51Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:09:57.006281",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "ticket_id": "",
+      "dispute_type": "",
+      "amount_disputed": "",
+      "dispute_status": "",
+      "estimated_resolution_days": "",
+      "timeline": "",
+      "summary": "No specific dispute information provided. Please supply details such as the type of dispute, amount, or transaction in question for analysis."
+    },
+    "metadata": {
+      "agent_name": "Dispute Management Agent",
+      "timestamp": "2024-06-14T00:15:51Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "agent_name": "Collections & Overdues Agent",
+  "agent_id": "6982f18430288e06db643e71",
+  "agent_purpose": "analyzer",
+  "description": "Returns overdue amounts, payment plans, and settlement options",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "account_id": "string",
+      "total_overdue": "number",
+      "overdue_breakdown": [
+        "any"
+      ],
+      "payment_plans": [
+        "any"
+      ],
+      "settlement_options": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "account_id": "",
+      "total_overdue": 0,
+      "overdue_breakdown": [],
+      "payment_plans": [],
+      "settlement_options": [],
+      "summary": "No account data was provided. Please supply specific account information or sample loan details to proceed with the analysis."
+    },
+    "metadata": {
+      "agent_name": "Collections & Overdues Agent",
+      "timestamp": "2024-06-14T12:37:13Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:13:21.342663",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "account_id": "",
+      "total_overdue": 0,
+      "overdue_breakdown": [],
+      "payment_plans": [],
+      "settlement_options": [],
+      "summary": "No account data was provided. Please supply specific account information or sample loan details to proceed with the analysis."
+    },
+    "metadata": {
+      "agent_name": "Collections & Overdues Agent",
+      "timestamp": "2024-06-14T12:37:13Z"
+    }
+  }
+}

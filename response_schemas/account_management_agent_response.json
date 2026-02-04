@@ -1,0 +1,53 @@
+{
+  "agent_name": "Account Management Agent",
+  "agent_id": "6982f091e35d4557a9b578d9",
+  "agent_purpose": "analyzer",
+  "description": "Returns account details, balance, and transaction history",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "account_number": "string",
+      "balance": "number",
+      "account_type": "string",
+      "transactions": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "account_number": "",
+      "balance": 0,
+      "account_type": "",
+      "transactions": [],
+      "summary": "No sample data or account details provided for analysis. Please provide valid account information or testing data."
+    },
+    "metadata": {
+      "agent_name": "Account Management Agent",
+      "timestamp": "2024-06-13T14:03:10Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:09:14.801641",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "account_number": "",
+      "balance": 0,
+      "account_type": "",
+      "transactions": [],
+      "summary": "No sample data or account details provided for analysis. Please provide valid account information or testing data."
+    },
+    "metadata": {
+      "agent_name": "Account Management Agent",
+      "timestamp": "2024-06-13T14:03:10Z"
+    }
+  }
+}

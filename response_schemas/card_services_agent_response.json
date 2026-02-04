@@ -1,0 +1,57 @@
+{
+  "agent_name": "Card Services Agent",
+  "agent_id": "6982f0d2c54f1f7c5ac0bea0",
+  "agent_purpose": "analyzer",
+  "description": "Returns card service action results, status, and confirmation details",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "card_number_masked": "string",
+      "card_type": "string",
+      "action": "string",
+      "card_status": "string",
+      "new_limit": "string",
+      "confirmation_id": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "card_number_masked": "",
+      "card_type": "",
+      "action": "",
+      "card_status": "",
+      "new_limit": "",
+      "confirmation_id": "",
+      "summary": "No card data provided. Please provide card details or a specific service request for analysis."
+    },
+    "metadata": {
+      "agent_name": "Card Services Agent",
+      "timestamp": "2024-07-02T14:49:21Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:10:18.950829",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "card_number_masked": "",
+      "card_type": "",
+      "action": "",
+      "card_status": "",
+      "new_limit": "",
+      "confirmation_id": "",
+      "summary": "No card data provided. Please provide card details or a specific service request for analysis."
+    },
+    "metadata": {
+      "agent_name": "Card Services Agent",
+      "timestamp": "2024-07-02T14:49:21Z"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "agent_name": "Loan & Credit Agent",
+  "agent_id": "6982f0e8d23515d220597459",
+  "agent_purpose": "analyzer",
+  "description": "Returns loan details, EMI information, and credit score data",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "loan_id": "string",
+      "loan_type": "string",
+      "loan_status": "string",
+      "outstanding_amount": "number",
+      "emi_amount": "number",
+      "next_emi_date": "string",
+      "prepayment_amount": "number",
+      "credit_score": "number",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "loan_id": "",
+      "loan_type": "",
+      "loan_status": "",
+      "outstanding_amount": 0,
+      "emi_amount": 0,
+      "next_emi_date": "",
+      "prepayment_amount": 0,
+      "credit_score": 0,
+      "summary": "No valid loan or credit data provided for analysis. Please provide specific loan or credit account information to proceed."
+    },
+    "metadata": {
+      "agent_name": "Loan & Credit Agent",
+      "timestamp": "2024-07-05T17:39:27Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:10:42.608314",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "loan_id": "",
+      "loan_type": "",
+      "loan_status": "",
+      "outstanding_amount": 0,
+      "emi_amount": 0,
+      "next_emi_date": "",
+      "prepayment_amount": 0,
+      "credit_score": 0,
+      "summary": "No valid loan or credit data provided for analysis. Please provide specific loan or credit account information to proceed."
+    },
+    "metadata": {
+      "agent_name": "Loan & Credit Agent",
+      "timestamp": "2024-07-05T17:39:27Z"
+    }
+  }
+}

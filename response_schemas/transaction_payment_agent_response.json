@@ -1,0 +1,57 @@
+{
+  "agent_name": "Transaction & Payment Agent",
+  "agent_id": "6982f0a5f292d0c2c6942176",
+  "agent_purpose": "analyzer",
+  "description": "Returns transaction details, payment status, and fund transfer information",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "transaction_id": "string",
+      "transaction_type": "string",
+      "amount": "string",
+      "recipient": "string",
+      "transaction_status": "string",
+      "timestamp": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "transaction_id": "",
+      "transaction_type": "",
+      "amount": "",
+      "recipient": "",
+      "transaction_status": "",
+      "timestamp": "",
+      "summary": "No valid transaction data provided for analysis. Please provide specific transaction details or a relevant query."
+    },
+    "metadata": {
+      "agent_name": "Transaction & Payment Agent",
+      "timestamp": "2024-06-14T12:51:11Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:09:36.759694",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "transaction_id": "",
+      "transaction_type": "",
+      "amount": "",
+      "recipient": "",
+      "transaction_status": "",
+      "timestamp": "",
+      "summary": "No valid transaction data provided for analysis. Please provide specific transaction details or a relevant query."
+    },
+    "metadata": {
+      "agent_name": "Transaction & Payment Agent",
+      "timestamp": "2024-06-14T12:51:11Z"
+    }
+  }
+}

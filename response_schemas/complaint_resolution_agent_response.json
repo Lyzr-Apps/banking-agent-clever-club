@@ -1,0 +1,57 @@
+{
+  "agent_name": "Complaint Resolution Agent",
+  "agent_id": "6982f12ac54f1f7c5ac0bea5",
+  "agent_purpose": "analyzer",
+  "description": "Returns complaint ticket details, status, and resolution timeline",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "ticket_id": "string",
+      "complaint_type": "string",
+      "complaint_status": "string",
+      "priority": "string",
+      "assigned_to": "string",
+      "estimated_resolution_date": "string",
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "ticket_id": "",
+      "complaint_type": "",
+      "complaint_status": "",
+      "priority": "",
+      "assigned_to": "",
+      "estimated_resolution_date": "",
+      "summary": "No specific complaint details provided in the input for analysis. Please submit a service complaint or issue details for logging and further processing."
+    },
+    "metadata": {
+      "agent_name": "Complaint Resolution Agent",
+      "timestamp": "2024-06-18T13:32:47Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:11:47.675470",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "ticket_id": "",
+      "complaint_type": "",
+      "complaint_status": "",
+      "priority": "",
+      "assigned_to": "",
+      "estimated_resolution_date": "",
+      "summary": "No specific complaint details provided in the input for analysis. Please submit a service complaint or issue details for logging and further processing."
+    },
+    "metadata": {
+      "agent_name": "Complaint Resolution Agent",
+      "timestamp": "2024-06-18T13:32:47Z"
+    }
+  }
+}

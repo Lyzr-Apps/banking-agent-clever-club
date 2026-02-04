@@ -1,0 +1,58 @@
+{
+  "agent_name": "Investment & Wealth Agent",
+  "agent_id": "6982f11630288e06db643e6c",
+  "agent_purpose": "analyzer",
+  "description": "Returns portfolio summaries, investment details, and wealth recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "portfolio_id": "string",
+      "total_value": "number",
+      "investments": [
+        "any"
+      ],
+      "performance": "string",
+      "recommendations": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "portfolio_id": "",
+      "total_value": 0,
+      "investments": [],
+      "performance": "",
+      "recommendations": [],
+      "summary": "No actual portfolio data was provided for analysis. Please supply sample portfolio or investment data to proceed with testing."
+    },
+    "metadata": {
+      "agent_name": "Investment & Wealth Agent",
+      "timestamp": "2024-06-14T20:53:03Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T07:11:26.806238",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "portfolio_id": "",
+      "total_value": 0,
+      "investments": [],
+      "performance": "",
+      "recommendations": [],
+      "summary": "No actual portfolio data was provided for analysis. Please supply sample portfolio or investment data to proceed with testing."
+    },
+    "metadata": {
+      "agent_name": "Investment & Wealth Agent",
+      "timestamp": "2024-06-14T20:53:03Z"
+    }
+  }
+}
